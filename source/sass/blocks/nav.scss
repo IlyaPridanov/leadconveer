@@ -19,6 +19,21 @@
     gap: 15px;
     flex-wrap: wrap;
   }
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  @media screen and (max-width: variables.$tablet-width) {
+    padding: 0 0 20px 0;
+    flex-direction: column;
+    background-color: variables.$black;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    padding-top: 20px;
+  }
 }
 
 .nav__item {

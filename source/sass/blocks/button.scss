@@ -17,6 +17,12 @@
   background-color: variables.$orange;
   border-radius: 20px;
 
+  @media screen and (max-width: variables.$min-tablet-width) {
+    height: 50px;
+
+    font-size: 18px;
+  }
+
   &:hover {
     cursor: pointer;
     background-color: variables.$orange-2;

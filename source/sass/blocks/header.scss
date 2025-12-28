@@ -2,10 +2,15 @@
 @use "../variables";
 
 .header {
+  position: relative;
   padding: 6px 0;
 
   background-color: variables.$black;
   border-radius: 0 0 25px 25px;
+
+  @media screen and (max-width: variables.$tablet-width) {
+    border-radius: 0;
+  }
 }
 
 .header__row {
@@ -13,10 +18,6 @@
   align-items: center;
   flex-wrap: wrap;
   width: 1885px;
-
-  @media screen and (max-width: variables.$desktop-width) {
-    gap: 10px;
-  }
 }
 
 .header__logo {
@@ -29,6 +30,18 @@
     margin-left: 0;
     margin-right: 0;
   }
+
+  @media screen and (max-width: variables.$big-mobile-width) {
+    flex: 0 0 180px;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    padding-left: 15px;
+    margin-bottom: 10px;
+  }
 }
 
 .header__social {
@@ -36,6 +49,14 @@
   display: flex;
   align-items: center;
   gap: 12px;
+
+  @media screen and (max-width: variables.$tablet-width) {
+    margin: 0 15px 0 auto;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    margin: 0 auto 0 0;
+  }
 
   & a {
     @include mixin.hover();
@@ -48,13 +69,34 @@
     @media screen and (max-width: variables.$min-desktop-width) {
       font-size: 22px;
     }
+
+    @media screen and (max-width: variables.$big-mobile-width) {
+      font-size: 14px;
+    }
   }
 
   & svg {
     display: block;
+
+    @media screen and (max-width: variables.$big-mobile-width) {
+      width: 25px;
+      height: 25px;
+    }
+  }
+
+  & img {
+    @media screen and (max-width: variables.$big-mobile-width) {
+      width: 25px;
+      height: 25px;
+    }
   }
 }
 
 .header__nav {
   margin: 0 auto;
+
+  @media screen and (max-width: variables.$tablet-width) {
+    order: 2;
+    margin: 0 0 0 auto;
+  }
 }

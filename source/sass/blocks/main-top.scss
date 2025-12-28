@@ -6,6 +6,11 @@
 
   background-color: variables.$grey-3;
   border-radius: 50px;
+
+  @media screen and (max-width: variables.$min-tablet-width) {
+    padding: 50px 0;
+    border-radius: 25px;
+  }
 }
 
 .main-top__text {
@@ -21,6 +26,22 @@
   @media screen and (max-width: variables.$min-desktop-width) {
     grid-template-columns: 1fr auto;
   }
+
+  @media screen and (max-width: variables.$min-tablet-width) {
+    font-size: 18px;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    margin: 15px 0;
+    font-size: 14px;
+  }
+
+  & img {
+    @media screen and (max-width: variables.$min-tablet-width) {
+      width: 35px;
+      height: 35px;
+    }
+  }
 }
 
 .main-top__row {
@@ -33,6 +54,14 @@
   @media screen and (max-width: variables.$min-desktop-width) {
     gap: 3%;
   }
+
+  @media screen and (max-width: variables.$min-tablet-width) {
+    grid-template-columns: 1fr;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    margin-bottom: 25px;
+  }
 }
 
 .main-top__img {
@@ -40,6 +69,10 @@
 
   @media screen and (max-width: variables.$desktop-width) {
     margin-right: 0;
+  }
+
+  @media screen and (max-width: variables.$min-tablet-width) {
+    order: -1;
   }
 }
 
@@ -54,6 +87,11 @@
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(6, 1fr);
+
+  @media screen and (max-width: variables.$min-tablet-width) {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
 
   & a {
     @include mixin.hover();
@@ -75,6 +113,10 @@
       padding: 13px;
 
       font-size: 18px;
+    }
+
+    @media screen and (max-width: variables.$min-tablet-width) {
+      border-radius: 15px;
     }
   }
 }
