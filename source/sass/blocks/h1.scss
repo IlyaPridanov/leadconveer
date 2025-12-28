@@ -12,6 +12,10 @@
     color: variables.$orange;
   }
 
+  @media screen and (max-width: variables.$min-desktop-width) {
+    font-size: 6vw;
+  }
+
   @media screen and (max-width: variables.$tablet-width) {
     font-size: 36px;
   }

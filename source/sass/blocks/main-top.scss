@@ -17,6 +17,10 @@
 
   line-height: 1.2;
   font-size: 30px;
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    grid-template-columns: 1fr auto;
+  }
 }
 
 .main-top__row {
@@ -25,6 +29,10 @@
   grid-template-columns: 1fr auto;
   gap: 100px;
   margin-bottom: 59px;
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    gap: 3%;
+  }
 }
 
 .main-top__img {
@@ -62,5 +70,11 @@
 
     background-color: variables.$white;
     border-radius: 25px 25px 0 0;
+
+    @media screen and (max-width: variables.$big-tablet-width) {
+      padding: 13px;
+
+      font-size: 18px;
+    }
   }
 }

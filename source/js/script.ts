@@ -1,3 +1,3 @@
-// import getSlider from './modules/getSlider';
+import getMobileMenu from './modules/getMobileMenu';
 
-// getSlider();
+getMobileMenu();
