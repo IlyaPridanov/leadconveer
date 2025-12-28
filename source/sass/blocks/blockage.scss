@@ -1,2 +1,64 @@
 @use "../mixin";
 @use "../variables";
+
+.blockage {
+  padding-top: 127px;
+}
+
+.blockage__caption {
+  margin-bottom: 44px;
+
+  text-align: center;
+
+  & strong {
+    display: block;
+  }
+}
+
+.blockage__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.blockage__item {
+  overflow: hidden;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr auto;
+
+  border-radius: 30px;
+  background-color: variables.$grey-3;
+  background-image: url('../img/bg-ellipse.svg');
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: auto;
+}
+
+.blockage__column {
+  padding: 60px 0 40px 40px;
+}
+
+.blockage__item-caption {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  line-height: 1.1;
+
+  & h3 {
+    margin: 5px 0 0 0;
+
+    font-size: 32px;
+    font-family: variables.$inter;
+    font-weight: 400;
+  }
+}
+
+.blockage__text {
+  margin: 21px 0 0;
+
+  font-size: 24px;
+  font-family: variables.$inter;
+  font-weight: 400;
+  line-height: 1.2;
+}

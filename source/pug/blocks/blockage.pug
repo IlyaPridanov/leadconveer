@@ -1,0 +1,47 @@
+-
+  const blockage = [
+    {
+      caption: "Оплата за результат",
+      text: "Вы платите только за переданные и&nbsp;получение вами целевые Лиды —&nbsp;их контактные данные (телефон, Telegram, email)",
+      imgName: "blockage-1",
+      width: "364",
+      height: "349",
+    },
+    {
+      caption: "Качественные лиды",
+      text: "Все передаваемые вам Лиды — это&nbsp;потенциальные клиенты, которые искали ваш товар или услугу",
+      imgName: "blockage-2",
+      width: "364",
+      height: "349",
+    },
+    {
+      caption: "Любой объём —<br>на ваш выбор",
+      text: "Покупайте сколько контактов потенциальных клиентов в месяц —&nbsp;сколько требуется вам!",
+      imgName: "blockage-3",
+      width: "367",
+      height: "379",
+    },
+    {
+      caption: "Комплекс технологий",
+      text: "После расчёта стоимости Лидов и&nbsp;оплаты выбранного пакета — вы&nbsp;получите уникальный код&nbsp;для&nbsp;своего сайта, который позволит отслеживать контакты тех, кто не оставил заявку",
+      imgName: "blockage-4",
+      width: "364",
+      height: "349",
+    },
+  ]
+
+section.blockage
+  .container
+    h2.h2.blockage__caption
+      |Завалим ваш отдел продаж
+      strong целевыми Лидами
+    .blockage__row
+      each item in blockage
+        .blockage__item
+          .blockage__column
+            .blockage__item-caption
+              h3!=item.caption
+              +svg("star","44","44")
+            p.blockage__text!=item.text
+          .blockage__img
+            +img(item.imgName,"png",item.width,item.height)
