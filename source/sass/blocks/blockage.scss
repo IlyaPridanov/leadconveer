@@ -19,6 +19,10 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .blockage__item {
@@ -33,10 +37,23 @@
   background-repeat: no-repeat;
   background-position: bottom right;
   background-size: auto;
+
+  @media screen and (max-width: variables.$big-mobile-width) {
+    padding: 30px 0 0;
+    grid-template-columns: 1fr;
+  }
 }
 
 .blockage__column {
   padding: 60px 0 40px 40px;
+
+  @media screen and (max-width: variables.$big-mobile-width) {
+    grid-template-columns: 1fr;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
 }
 
 .blockage__item-caption {
@@ -51,6 +68,27 @@
     font-size: 32px;
     font-family: variables.$inter;
     font-weight: 400;
+
+    @media screen and (max-width: variables.$tablet-width) {
+      font-size: 26px;
+    }
+
+    @media screen and (max-width: variables.$big-mobile-width) {
+      margin-top: 6px;
+    }
+
+    @media screen and (max-width: variables.$mobile-width) {
+      font-size: 20px;
+    }
+  }
+
+  & svg {
+    display: block;
+
+    @media screen and (max-width: variables.$mobile-width) {
+      width: 30px;
+      height: 30px;
+    }
   }
 }
 
@@ -61,4 +99,21 @@
   font-family: variables.$inter;
   font-weight: 400;
   line-height: 1.2;
+
+  @media screen and (max-width: variables.$tablet-width) {
+    font-size: 18px;
+  }
+
+  @media screen and (max-width: variables.$mobile-width) {
+    font-size: 15px;
+  }
+}
+
+.blockage__img {
+  align-self: end;
+
+  @media screen and (max-width: variables.$big-mobile-width) {
+    display: flex;
+    justify-content: flex-end;
+  }
 }
