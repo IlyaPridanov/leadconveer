@@ -1,0 +1,42 @@
+@use "../mixin";
+@use "../variables";
+
+.h1 {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  padding-left: 78px;
+  width: fit-content;
+  max-width: 100%;
+
+  @include mixin.font-pt(56px,700,1.2,variables.$text-color);
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 0;
+
+    display: block;
+    height: 90%;
+    width: 5px;
+
+    background-image: variables.$caption-gradient;
+
+    @media screen and (max-width: variables.$big-tablet-width) {
+      display: none;
+    }
+  }
+
+  @media screen and (max-width: variables.$big-tablet-width) {
+    padding-left: 0;
+  }
+
+  @media screen and (max-width: variables.$tablet-width) {
+    font-size: 36px;
+  }
+
+  @media screen and (max-width: variables.$big-mobile-width) {
+    font-size: 20px;
+  }
+}
