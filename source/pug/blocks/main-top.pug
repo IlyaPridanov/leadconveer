@@ -1,0 +1,46 @@
+-
+  const topTags = [
+    {
+      name: "Лидогенерация в b2b",
+      link: "#",
+    },
+    {
+      name: "Биржа лидов",
+      link: "#",
+    },
+    {
+      name: "Сервис по Лидгену",
+      link: "#",
+    },
+    {
+      name: "Лиды для производства",
+      link: "#",
+    },
+    {
+      name: "Клиенты<br>для бизнеса",
+      link: "#",
+    },
+    {
+      name: "Определить телефон посетителя сайта",
+      link: "#",
+    },
+  ]
+
+section.main-top
+  .container
+    .main-top__row
+      .main-top__column
+        h1.h1.main-top__caption
+          strong  Лидогенерация
+          |для бизнеса
+        p.main-top__text
+          |Покупайте только целевые лиды по фиксированной цене от 300 ₽
+          +img("icon-$","png","72","72")
+        a(href="#").button.main-top__btn
+          |Выбрать пакет лидов
+      .main-top__img
+        +img("main-girl","png","850","497")
+    ul.main-top__tags
+      each item in topTags
+        li
+          a(href=item.link)!=item.name

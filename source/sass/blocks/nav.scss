@@ -3,6 +3,10 @@
 
 .nav__hamburger {
   display: none;
+
+  @media screen and (max-width: variables.$tablet-width) {
+    display: block;
+  }
 }
 
 .nav__list {

@@ -1,2 +1,62 @@
 @use "../mixin";
 @use "../variables";
+
+.main-top {
+  padding-top: 60px;
+
+  background-color: variables.$grey-3;
+  border-radius: 50px;
+}
+
+.main-top__text {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 525px 1fr;
+  gap: 20px;
+  margin: 43px 0;
+
+  line-height: 1.2;
+  font-size: 30px;
+}
+
+.main-top__row {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr auto;
+  gap: 100px;
+  margin-bottom: 59px;
+}
+
+.main-top__img {
+  margin-right: 30px;
+}
+
+.main-top__caption {
+  & strong {
+    display: block;
+  }
+}
+
+.main-top__tags {
+  @include mixin.list();
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(6, 1fr);
+
+  & a {
+    @include mixin.hover();
+    @include mixin.center();
+    padding: 25px 13px;
+    height: 100%;
+
+    font-family: variables.$inter;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1;
+    color: variables.$grey-4;
+
+    background-color: variables.$white;
+    border-radius: 25px 25px 0 0;
+  }
+}

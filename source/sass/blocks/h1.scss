@@ -4,6 +4,14 @@
 .h1 {
   margin: 0;
 
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 1;
+
+  & strong {
+    color: variables.$orange;
+  }
+
   @media screen and (max-width: variables.$tablet-width) {
     font-size: 36px;
   }
