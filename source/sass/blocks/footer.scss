@@ -1,0 +1,109 @@
+@use "../mixin";
+@use "../variables";
+
+.footer {
+  padding: 80px 0;
+  background-color: variables.$black;
+  border-radius: 35px 35px 0 0;
+
+  @media screen and (max-width: variables.$mobile-width) {
+    padding: 50px 0;
+  }
+}
+
+.footer__copy {
+  margin: 0 0 20px;
+
+  font-size: 32px;
+  font-weight: 400;
+  color: variables.$white;
+  font-family: variables.$inter;
+  text-align: center;
+  line-height: 1.2;
+
+  @media screen and (max-width: variables.$mobile-width) {
+    font-size: 20px;
+  }
+}
+
+.footer__text {
+  margin: 0 0 44px;
+
+  font-size: 24px;
+  font-weight: 400;
+  color: variables.$white;
+  font-family: variables.$inter;
+  text-align: center;
+  line-height: 1.1;
+
+  @media screen and (max-width: variables.$mobile-width) {
+    font-size: 16px;
+  }
+}
+
+.footer__list {
+  @include mixin.list();
+  @include mixin.center();
+  flex-wrap: wrap;
+  gap: 15px;
+
+  & li {
+    position: relative;
+
+    @media screen and (max-width: variables.$mobile-width) {
+      flex: 0 0 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    &::after {
+      content: "|";
+
+      position: absolute;
+      top: 50%;
+      right: -12px;
+      transform: translateY(-50%);
+
+      font-size: 20px;
+      font-weight: 400;
+      font-family: variables.$inter;
+      color: variables.$grey-4;
+
+      @media screen and (max-width: variables.$mobile-width) {
+        display: none;
+      }
+    }
+
+    &:last-child::after {
+      display: none;
+    }
+  }
+
+  & a {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: variables.$inter;
+    color: variables.$grey-4;
+
+    @media screen and (max-width: variables.$mobile-width) {
+      font-size: 14px;
+      text-align: center;
+    }
+
+    &:hover {
+      color: variables.$white;
+    }
+
+    &:active {
+      color: variables.$orange;
+    }
+
+    &:disabled,
+    &.disabled {
+      cursor: not-allowed;
+      pointer-events: none;
+
+      color: variables.$grey-1;
+    }
+  }
+}

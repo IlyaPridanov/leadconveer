@@ -1,0 +1,33 @@
+-
+  const footer = [
+    {
+      name: "Блог",
+      link: "#",
+    },
+    {
+      name: "Договор-оферта",
+      link: "#",
+    },
+    {
+      name: "Политика конфиденциальности",
+      link: "#",
+    },
+    {
+      name: "Соглашение об обработке данных",
+      link: "#",
+    },
+    {
+      name: "Вход в личный кабинет",
+      link: "#",
+    },
+  ]
+
+footer.footer
+  .container.footer__row
+    p.footer__copy
+      |&copy; 2025 Все права защищены. Технология «Лид Конвейер» - лидогенерация для бизнеса.
+    p.footer__text ООО «ДС-ГРУПП» ИНН 7801355174 ОГРН 1187847129425
+    ul.footer__list
+      each item in footer
+        li
+          a(href=item.link)!=item.name
