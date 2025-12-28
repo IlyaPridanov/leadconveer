@@ -1,0 +1,30 @@
+-
+  const nav = [
+    {
+      name: "Как это работает",
+      link: "#hov",
+    },
+    {
+      name: "Цена",
+      link: "#price",
+    },
+    {
+      name: "Отзывы",
+      link: "#reviews",
+    },
+    {
+      name: "Контакты",
+      link: "#contacts",
+    },
+  ]
+
+nav.header__nav.nav
+  ul.nav__list(data-block="nav").js-block
+    each item in nav
+      li.nav__item
+        a(href=item.link)!=item.name
+  button(type="button", data-block="nav").hamburger.header__hamburger.js-btn
+    span.hamburger__bar.hamburger__bar--bar1
+    span.hamburger__bar.hamburger__bar--bar2
+    span.hamburger__bar.hamburger__bar--bar3
+    span.hamburger__bar.hamburger__bar--bar4
