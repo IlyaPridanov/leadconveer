@@ -29,6 +29,10 @@
 
 .main-top__img {
   margin-right: 30px;
+
+  @media screen and (max-width: variables.$desktop-width) {
+    margin-right: 0;
+  }
 }
 
 .main-top__caption {

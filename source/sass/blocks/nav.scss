@@ -14,12 +14,30 @@
   display: flex;
   align-items: center;
   gap: 60px;
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
+
+.nav__item {
+  flex: 0 0 auto;
 }
 
 .nav__link {
   color: variables.$white;
   font-size: 24px;
   letter-spacing: -0.02em;
+  text-align: center;
+
+  @media screen and (max-width: variables.$min-desktop-width) {
+    font-size: 20px;
+  }
+
+  @media screen and (max-width: variables.$big-tablet-width) {
+    font-size: 18px;
+  }
 
   &:hover {
     color: variables.$grey-1;

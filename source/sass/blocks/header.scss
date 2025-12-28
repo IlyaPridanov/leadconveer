@@ -13,6 +13,10 @@
   align-items: center;
   flex-wrap: wrap;
   width: 1885px;
+
+  @media screen and (max-width: variables.$desktop-width) {
+    gap: 10px;
+  }
 }
 
 .header__logo {
@@ -20,6 +24,11 @@
   display: block;
   margin-left: 38px;
   margin-right: 86px;
+
+  @media screen and (max-width: variables.$desktop-width) {
+    margin-left: 0;
+    margin-right: 0;
+  }
 }
 
 .header__social {
@@ -35,6 +44,10 @@
     font-size: 32px;
     font-family: variables.$inter;
     font-weight: 300;
+
+    @media screen and (max-width: variables.$min-desktop-width) {
+      font-size: 22px;
+    }
   }
 
   & svg {
