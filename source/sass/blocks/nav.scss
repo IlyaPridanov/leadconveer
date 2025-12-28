@@ -9,4 +9,27 @@
   @include mixin.list();
   display: flex;
   align-items: center;
+  gap: 60px;
+}
+
+.nav__link {
+  color: variables.$white;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+
+  &:hover {
+    color: variables.$grey-1;
+  }
+
+  &:active {
+    color: variables.$orange;
+  }
+
+  &:disabled,
+  &.disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+
+    color: variables.$grey-2;
+  }
 }
