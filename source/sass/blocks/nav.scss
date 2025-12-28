@@ -1,2 +1,12 @@
 @use "../mixin";
 @use "../variables";
+
+.nav__hamburger {
+  display: none;
+}
+
+.nav__list {
+  @include mixin.list();
+  display: flex;
+  align-items: center;
+}

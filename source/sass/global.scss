@@ -20,7 +20,7 @@ body {
     min-height: 100%;
     margin: 0;
     padding: 0;
-    font-family: variables.$ptsans;
+    font-family: variables.$mont;
     font-size: 16px;
     line-height: 1;
     font-weight: 400;
@@ -64,4 +64,12 @@ img {
 
 .hidden {
     display: none !important;
+}
+
+.container {
+    max-width: 100%;
+    width: 1810px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
 }

@@ -59,7 +59,7 @@
 }
 
 @mixin font-pt($size , $weight ,$height, $color) {
-  font-family: variables.$ptsans;
+  font-family: variables.$mont;
   font-size: $size ;
   font-weight: $weight;
   line-height: $height;
@@ -67,7 +67,7 @@
 }
 
 @mixin font-bebas($size , $weight ,$height, $color) {
-  font-family: variables.$bebas;
+  font-family: variables.$inter;
   font-size: $size ;
   font-weight: $weight;
   line-height: $height;

@@ -1,5 +1,15 @@
 header.header
-  .conteiner.header__row
+  .container.header__row
     a.header__logo
       +img("logo","png","251","70")
     include nav.pug
+    ul.header__social
+      li
+        a(href="#", aria-label="whatsapp")
+          +img("icon-whats","png","40","40")
+      li
+        a(href="#", aria-label="telegram")
+          +svg("tg","40","40")
+      li
+        a(href="tel:+74951183282", aria-label="телефон")
+          |+7 495 118-32-82
