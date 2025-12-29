@@ -21,7 +21,7 @@ module.exports = (env, argv) => {
     output: {
       filename: 'js/[name].min.js',
       path: path.resolve(__dirname, 'build'),
-      publicPath: '/',
+      publicPath: isProduction ? './' : '/',
       clean: true,
     },
     devtool: isProduction ? 'source-map' : 'eval-source-map',
@@ -194,10 +194,12 @@ module.exports = (env, argv) => {
       new HtmlWebpackPlugin({
         template: './source/index.pug',
         filename: 'index.html',
-        inject: true
+        inject: true,
+        base: isProduction ? '.' : false,
       }),
       new MiniCssExtractPlugin({
         filename: isProduction ? 'css/style.min.css' : 'css/style.css',
+        chunkFilename: isProduction ? 'css/[id].min.css' : 'css/[id].css',
       }),
       new SpriteLoaderPlugin({
         plainSprite: true,
